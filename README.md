@@ -2,6 +2,10 @@
 
 # Laravel Go Amplitude
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-amplitude?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-amplitude/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-amplitude/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-amplitude/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-amplitude?style=flat-square)](LICENSE.md)
+
 [Amplitude browser SDK](https://amplitude.com) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-amplitude](https://github.com/jeffersongoncalves/laravel-amplitude). The settings live in the same `settings` rows (group `amplitude`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
